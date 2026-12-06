@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+
+# Local firmware inputs and generated firmware images.
+/firmware/
+/analysis/2.1/
+/analysis/2.5.2/
+*.mid
+*.bin
+*.lod
